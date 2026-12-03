@@ -4,6 +4,14 @@ Every notable change to the skills is recorded here. The format follows [Keep a 
 
 ## [Unreleased]
 
+### Added
+
+- The `georgeracu` marketplace lists a second plugin, [skill-eval](https://github.com/georgeracu/skill-eval), the harness that runs the eval packs: `claude plugin install skill-eval@georgeracu`.
+
+### Changed
+
+- The links to skill-eval name `georgeracu/skill-eval`, the repository's new address.
+
 ## [0.6.0] - 2026-11-27
 
 ### Added

@@ -101,7 +101,7 @@ A rule that starts a domain skill from the state of a file, such as an approved 
 
 ## Eval terms
 
-These terms come from [skill-eval](https://github.com/bareword/skill-eval), the harness that runs the eval packs. No `SKILL.md` uses them, because they describe how the skills are measured, not what the skills do.
+These terms come from [skill-eval](https://github.com/georgeracu/skill-eval), the harness that runs the eval packs. No `SKILL.md` uses them, because they describe how the skills are measured, not what the skills do.
 
 ### Eval pack
 

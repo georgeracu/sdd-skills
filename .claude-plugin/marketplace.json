@@ -9,6 +9,13 @@
       "description": "Spec-driven development skills with blocking quality gates and an audit trail.",
       "category": "development",
       "keywords": ["spec-driven-development", "sdd", "quality-gates"]
+    },
+    {
+      "name": "skill-eval",
+      "source": { "source": "github", "repo": "georgeracu/skill-eval" },
+      "description": "Eval-driven improvement loop for agent skills, with a with-skill/without-skill baseline, a blind judge, and two human gates.",
+      "category": "development",
+      "keywords": ["agent-skills", "evals", "benchmark"]
     }
   ]
 }
