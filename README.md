@@ -15,6 +15,12 @@ claude plugin marketplace add georgeracu/sdd-skills
 claude plugin install sdd@georgeracu
 ```
 
+The same marketplace lists [skill-eval](https://github.com/georgeracu/skill-eval), the harness that runs the eval packs:
+
+```
+claude plugin install skill-eval@georgeracu
+```
+
 **Agent Plugins 1.0 clients** can install `plugins/sdd` as a plugin. I smoke-tested two clients on a scratch repository, and each started `spec-discovery`, which asked its first question.
 
 | Client | Version tested | Install | Skill names |

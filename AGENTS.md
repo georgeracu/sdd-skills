@@ -9,7 +9,7 @@ How this repository works, for a person or an agent about to change it. Terms in
 | `plugins/sdd/skills/<name>/SKILL.md` | The skills. Each `SKILL.md` is the single source of truth for what that skill does. Some skills also have a `references/` folder, and `spec-setup` has the `scaffold/` it copies into a project. |
 | `plugins/sdd/.claude-plugin/plugin.json` | The Claude Code plugin manifest. |
 | `plugins/sdd/plugin.json` | The Agent Plugins 1.0 manifest. Its `version` must equal the one in the Claude Code manifest. See [Releasing](#releasing). |
-| `.claude-plugin/marketplace.json` | The marketplace entry. Its plugin source is `./plugins/sdd`, which is the plugin root, so an install copies the plugin and not the site or the evals. It has no version of its own. |
+| `.claude-plugin/marketplace.json` | The marketplace. It lists two plugins. `sdd` has the source `./plugins/sdd`, which is the plugin root, so an install copies the plugin and not the site or the evals. `skill-eval` has the GitHub repository `georgeracu/skill-eval` as its source. The marketplace has no version of its own. |
 | `evals/<name>/` | The **eval pack** for one skill: `evals.json`, the input files under `files/`, and the committed results under `results/`. The packs live outside `plugins/sdd/` so that no install copies them. |
 | `.claude/skills/sdd/`, `.agents/skills/sdd/` | Real directories that hold one symlink per skill, pointing to `plugins/sdd/skills/<name>`, so an agent opening this repository can use the skills on the repository itself. |
 | `tests/` | Python tests for the scripts that ship in skills, and the check that each domain skill's copy of `references/formats.md` matches. |
@@ -49,10 +49,10 @@ Before you mark a skill user-invoked, search for `sdd:<name>` in `plugins/sdd/sk
 
 ## Running the evals
 
-The packs run with [skill-eval](https://github.com/bareword/skill-eval) v0.3.0 or later, because the `spec-implement` pack sets a `runner-settings.json` that earlier versions do not read. skill-eval needs Python 3.10 or later and the `claude` CLI. Install it from a checkout:
+The packs run with [skill-eval](https://github.com/georgeracu/skill-eval) v0.3.0 or later, because the `spec-implement` pack sets a `runner-settings.json` that earlier versions do not read. skill-eval needs Python 3.10 or later and the `claude` CLI. Install it from a checkout:
 
 ```bash
-git clone --branch v0.3.0 https://github.com/bareword/skill-eval.git ../skill-eval
+git clone --branch v0.3.0 https://github.com/georgeracu/skill-eval.git ../skill-eval
 python3 -m venv ../skill-eval/.venv
 ../skill-eval/.venv/bin/pip install -e ../skill-eval
 ```
