@@ -21,6 +21,15 @@ The same marketplace lists [skill-eval](https://github.com/georgeracu/skill-eval
 claude plugin install skill-eval@georgeracu
 ```
 
+**omp** reads the same Claude Code marketplace:
+
+```
+omp plugin marketplace add georgeracu/sdd-skills
+omp plugin install sdd@georgeracu
+```
+
+Skills are namespaced by the plugin name; invoke them as `/skill:sdd/<name>`, for example `/skill:sdd/spec-setup`.
+
 **Agent Plugins 1.0 clients** can install `plugins/sdd` as a plugin. I smoke-tested two clients on a scratch repository, and each started `spec-discovery`, which asked its first question.
 
 | Client | Version tested | Install | Skill names |
