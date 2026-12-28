@@ -8,9 +8,12 @@ Every notable change to the skills is recorded here. The format follows [Keep a 
 
 - The `georgeracu` marketplace lists a second plugin, [skill-eval](https://github.com/georgeracu/skill-eval), the harness that runs the eval packs: `claude plugin install skill-eval@georgeracu`.
 
+- A code of conduct (`CODE_OF_CONDUCT.md`) and a security policy (`SECURITY.md`), linked from the README and CONTRIBUTING.
+
 ### Changed
 
 - The links to skill-eval name `georgeracu/skill-eval`, the repository's new address.
+- 
 
 ## [0.6.0] - 2026-11-27
 
