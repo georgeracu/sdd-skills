@@ -21,3 +21,6 @@ British English, direct prose, and no em-dashes.
 ## Adding a skill
 
 Add the folder under `plugins/sdd/skills/`, an entry in `site/skills.yaml`, and symlinks in `.claude/skills/sdd/` and `.agents/skills/sdd/` so this repository can use the skill on itself.
+
+Please follow the [Code of Conduct](CODE_OF_CONDUCT.md). Report vulnerabilities privately as described in [SECURITY.md](SECURITY.md).
+
