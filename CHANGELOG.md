@@ -14,6 +14,10 @@ Every notable change to the skills is recorded here. The format follows [Keep a 
 - The README, `AGENTS.md` and the glossary link to the [skill-eval documentation](https://georgeracu.com/skill-eval/).
 - The links to skill-eval name `georgeracu/skill-eval`, the repository's new address.
 
+### Fixed
+
+- Long skill names no longer overlap in the sidebar of the documentation site, and their badges stay on one line.
+
 ## [0.6.0] - 2026-11-27
 
 ### Added
