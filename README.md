@@ -15,7 +15,7 @@ claude plugin marketplace add georgeracu/sdd-skills
 claude plugin install sdd@georgeracu
 ```
 
-The same marketplace lists [skill-eval](https://github.com/georgeracu/skill-eval), the harness that runs the eval packs:
+The same marketplace lists [skill-eval](https://georgeracu.com/skill-eval/) ([source](https://github.com/georgeracu/skill-eval)), the harness that runs the eval packs:
 
 ```
 claude plugin install skill-eval@georgeracu
