@@ -101,11 +101,11 @@ A rule that starts a domain skill from the state of a file, such as an approved 
 
 ## Eval terms
 
-These terms come from [skill-eval](https://github.com/georgeracu/skill-eval), the harness that runs the eval packs. No `SKILL.md` uses them, because they describe how the skills are measured, not what the skills do.
+These terms come from [skill-eval](https://georgeracu.com/skill-eval/), the harness that runs the eval packs. No `SKILL.md` uses them, because they describe how the skills are measured, not what the skills do.
 
 ### Eval pack
 
-The test cases for one skill, kept in `evals/<name>/`: `evals.json` holds each case's prompt, its expected outcome and the checks to grade, `files/` holds the input files a case stages, and `results/` holds the committed results of each iteration.
+The test cases for one skill, kept in `evals/<name>/`: `evals.json` holds each case's prompt, its expected outcome and the checks to grade, `files/` holds the input files a case stages, and `results/` holds the committed results of each iteration. Format: [Eval pack](https://georgeracu.com/skill-eval/reference/#eval-pack) in the skill-eval reference.
 
 ### Arm
 
@@ -113,8 +113,8 @@ One configuration in which every case runs. The skill arm has the skill installe
 
 ### Baseline
 
-The arm a skill is compared with. With `--baseline none` it is the same task with no skill (`without_skill`). With `--baseline snapshot` it is an earlier copy of the same skill (`old_skill`), taken with `skill-eval snapshot` before the change. A no-skill baseline measures the skill against having nothing; a snapshot baseline measures whether a change helped.
+The arm a skill is compared with. With `--baseline none` it is the same task with no skill (`without_skill`). With `--baseline snapshot` it is an earlier copy of the same skill (`old_skill`), taken with `skill-eval snapshot` before the change. A no-skill baseline measures the skill against having nothing; a snapshot baseline measures whether a change helped. Options: [CLI surface](https://georgeracu.com/skill-eval/reference/#cli-surface) in the skill-eval reference.
 
 ### Iteration
 
-One full run of an eval pack: both arms for every case, the grading and the judging. Iterations are numbered in order, and each one commits `results/iteration-N.md` and `results/iteration-N.json`. The Evals page on the site shows the latest iteration for each skill.
+One full run of an eval pack: both arms for every case, the grading and the judging. Iterations are numbered in order, and each one commits `results/iteration-N.md` and `results/iteration-N.json`. The Evals page on the site shows the latest iteration for each skill. Format: [iteration-N.json](https://georgeracu.com/skill-eval/reference/#iteration-njson) in the skill-eval reference.

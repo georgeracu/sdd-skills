@@ -49,7 +49,7 @@ Before you mark a skill user-invoked, search for `sdd:<name>` in `plugins/sdd/sk
 
 ## Running the evals
 
-The packs run with [skill-eval](https://github.com/georgeracu/skill-eval) v0.3.0 or later, because the `spec-implement` pack sets a `runner-settings.json` that earlier versions do not read. skill-eval needs Python 3.10 or later and the `claude` CLI. Install it from a checkout:
+The packs run with [skill-eval](https://github.com/georgeracu/skill-eval) ([documentation](https://georgeracu.com/skill-eval/)) v0.3.0 or later, because the `spec-implement` pack sets a `runner-settings.json` that earlier versions do not read. skill-eval needs Python 3.10 or later and the `claude` CLI. Install it from a checkout:
 
 ```bash
 git clone --branch v0.3.0 https://github.com/georgeracu/skill-eval.git ../skill-eval
