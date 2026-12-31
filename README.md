@@ -109,3 +109,4 @@ See [CONTRIBUTING.md](CONTRIBUTING.md).
 ## Licence
 
 MIT. See `LICENSE`.
+See the [Code of Conduct](CODE_OF_CONDUCT.md) and [Security Policy](SECURITY.md).
