@@ -6,6 +6,7 @@ Every notable change to the skills is recorded here. The format follows [Keep a 
 
 ### Added
 
+- A Dependabot configuration (`.github/dependabot.yml`) for the npm packages of the site and for the GitHub Actions.
 - The `georgeracu` marketplace lists a second plugin, [skill-eval](https://github.com/georgeracu/skill-eval), the harness that runs the eval packs: `claude plugin install skill-eval@georgeracu`.
 
 ### Changed
