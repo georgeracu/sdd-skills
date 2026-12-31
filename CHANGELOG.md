@@ -11,6 +11,7 @@ Every notable change to the skills is recorded here. The format follows [Keep a 
 
 ### Changed
 
+- The README, `AGENTS.md` and the glossary link to the [skill-eval documentation](https://georgeracu.com/skill-eval/).
 - The links to skill-eval name `georgeracu/skill-eval`, the repository's new address.
 
 ## [0.6.0] - 2026-11-27
