@@ -1,0 +1,26 @@
+/*
+ * lucode-starlight gives each sidebar link a fixed height, so a name that wraps overlaps its
+ * neighbours. These rules let an entry grow with its content, and move a badge that does not fit
+ * beside the name onto a line of its own. The selectors are more specific than
+ * the theme's scoped ones, so the order in which the stylesheets load does not matter.
+ */
+a.entry-link[href] {
+  height: auto;
+  min-height: 1.875rem;
+}
+
+/* Fill the whole entry, so that the current-page and hover backgrounds still cover it. */
+a.entry-link[href] > .entry-link-inner {
+  height: auto;
+  align-self: stretch;
+  padding-block: 0.25rem;
+  flex-wrap: wrap;
+  align-content: center;
+  gap: 0.25rem 0.5rem;
+}
+
+a.entry-link[href] .entry-badge {
+  margin-left: 0;
+  white-space: nowrap;
+  flex-shrink: 0;
+}

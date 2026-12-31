@@ -27,6 +27,7 @@ export default defineConfig({
       description: 'Spec-driven development for coding agents, with quality gates that block and an audit trail that stays.',
       locales: { root: { label: 'English', lang: 'en-GB' } },
       social: [{ icon: 'github', label: 'GitHub', href: 'https://github.com/georgeracu/sdd-skills' }],
+      customCss: ['./src/styles/sidebar.css'],
       editLink: { baseUrl: 'https://github.com/georgeracu/sdd-skills/edit/main/site/' },
       head: [
         { tag: 'link', attrs: { rel: 'alternate', type: 'application/rss+xml', title: 'SDD Skills changelog', href: '/sdd-skills/changelog.xml' } },
