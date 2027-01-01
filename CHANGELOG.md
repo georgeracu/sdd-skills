@@ -13,6 +13,7 @@ Every notable change to the skills is recorded here. The format follows [Keep a 
 
 - The README, `AGENTS.md` and the glossary link to the [skill-eval documentation](https://georgeracu.com/skill-eval/).
 - The links to skill-eval name `georgeracu/skill-eval`, the repository's new address.
+- `ROADMAP.md` says that v0.6.0 is frozen: the skills take only fixes, and new features wait until the freeze ends.
 
 ### Fixed
 

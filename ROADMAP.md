@@ -2,6 +2,10 @@
 
 These are candidates, not commitments. Each one names the gap in the current skills that it would close. The order is not a priority order.
 
+## Feature freeze
+
+[v0.6.0](https://github.com/georgeracu/sdd-skills/releases/tag/v0.6.0) is frozen for now: the skills take only fixes, released as 0.6.x patch versions. The candidates below wait until the freeze ends.
+
 ## Skills
 
 ### A property-based testing skill
