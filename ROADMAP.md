@@ -2,6 +2,10 @@
 
 These are candidates, not commitments. Each one names the gap in the current skills that it would close. The order is not a priority order.
 
+## Pilot version
+
+The pilot that starts in January 2027 uses [v0.6.0](https://github.com/georgeracu/sdd-skills/releases/tag/v0.6.0). Until the review at the end of its fourth week, the skills take only fixes, released as 0.6.x patch versions. The candidates below wait until then.
+
 ## Skills
 
 ### A property-based testing skill
